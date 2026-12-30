@@ -6,15 +6,16 @@ background: '{{ .bg }}'
 details: {{ if eq .variant "dark" }}darker{{ else }}lighter{{ end }}
 foreground: '{{ .tx }}'
 terminal_colors:
+  {{- $bright := "300" }}{{- if eq .variant "light" }}{{- $bright = "700" }}{{- end }}
   bright:
     black: '{{ .bg5 }}'
-    blue: '{{ index (index .shades "delft") "300" }}'
-    cyan: '{{ index (index .shades "teal") "300" }}'
+    blue: '{{ index (index .shades "delft") $bright }}'
+    cyan: '{{ index (index .shades "teal") $bright }}'
     green: '{{ .moss }}'
-    magenta: '{{ index (index .shades "plum") "300" }}'
-    red: '{{ index (index .shades "ember") "300" }}'
+    magenta: '{{ index (index .shades "plum") $bright }}'
+    red: '{{ index (index .shades "ember") $bright }}'
     white: '{{ .tx }}'
-    yellow: '{{ index (index .shades "amber") "300" }}'
+    yellow: '{{ index (index .shades "amber") $bright }}'
   normal:
     black: '{{ .bg2 }}'
     blue: '{{ .delft }}'
