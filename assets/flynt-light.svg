@@ -12,7 +12,7 @@ black
 red
 </text><text x="105" y="70" fill="#2C7043" class="Dynamic" font-family="monospace" font-size=".6em">
 green
-</text><text x="135" y="70" fill="#8B5F05" class="Dynamic" font-family="monospace" font-size=".6em">
+</text><text x="135" y="70" fill="#8E6105" class="Dynamic" font-family="monospace" font-size=".6em">
 yellow
 </text><text x="170" y="70" fill="#236489" class="Dynamic" font-family="monospace" font-size=".6em">
 blue
@@ -30,7 +30,7 @@ black
 red
 </text><text x="105" y="85" fill="#636912" class="Dynamic" font-family="monospace" font-size=".6em">
 green
-</text><text x="135" y="85" fill="#6C4903" class="Dynamic" font-family="monospace" font-size=".6em">
+</text><text x="135" y="85" fill="#6F4B01" class="Dynamic" font-family="monospace" font-size=".6em">
 yellow
 </text><text x="170" y="85" fill="#134E6E" class="Dynamic" font-family="monospace" font-size=".6em">
 blue
@@ -44,8 +44,8 @@ white
 ~/project
 </text><text x="65" y="110" fill="#2C7043" class="Dynamic" font-family="monospace" font-size=".6em">
 git(
-    </text><text x="85" y="110" fill="#8B5F05" class="Dynamic" font-family="monospace" font-size=".6em">
+    </text><text x="85" y="110" fill="#8E6105" class="Dynamic" font-family="monospace" font-size=".6em">
       main
     </text><text x="113" y="110" fill="#2C7043" class="Dynamic" font-family="monospace" font-size=".6em">
       )
-</text><path stroke="#8B5F05" d="M15 120v10" class="Dynamic" style="stroke-width:2"/></svg>
+</text><path stroke="#8E6105" d="M15 120v10" class="Dynamic" style="stroke-width:2"/></svg>

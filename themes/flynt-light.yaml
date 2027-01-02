@@ -1,4 +1,4 @@
-accent: '#8B5F05'
+accent: '#8E6105'
 background: '#FAF6E9'
 details: lighter
 foreground: '#1A1512'
@@ -11,7 +11,7 @@ terminal_colors:
     magenta: '#662D5D'
     red: '#86160B'
     white: '#1A1512'
-    yellow: '#6C4903'
+    yellow: '#6F4B01'
   normal:
     black: '#EFEAD9'
     blue: '#236489'
@@ -20,4 +20,4 @@ terminal_colors:
     magenta: '#803F75'
     red: '#A7281B'
     white: '#3D3228'
-    yellow: '#8B5F05'
+    yellow: '#8E6105'
